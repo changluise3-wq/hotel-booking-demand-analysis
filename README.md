@@ -1,5 +1,6 @@
 # Hotel Booking Demand Analysis
 ## Key Visualisations
+This project analyses hotel booking demand data using Python, Pandas, Matplotlib, and Seaborn to identify booking trends, cancellation patterns, and customer behaviour. The analysis transforms raw hotel booking data into actionable business insights through data cleaning, exploratory data analysis (EDA), and visualisation.
 
 ### Cancellation Rate by Customer Type
 
@@ -16,6 +17,14 @@
 ### Correlation Heatmap
 
 ![Correlation Heatmap](Q8_Correlation_Heatmap.png)
+
+## Key Findings
+
+- Transient customers recorded the highest cancellation rate.
+- Longer lead times were associated with higher cancellation rates.
+- Online travel agencies generated a large proportion of bookings.
+- City Hotels achieved higher average daily rates (ADR) than Resort Hotels.
+- Booking demand peaked during the summer holiday season.
 
 ## Project Overview
 
