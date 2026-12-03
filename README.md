@@ -1,4 +1,21 @@
 # Hotel Booking Demand Analysis
+## Key Visualisations
+
+### Cancellation Rate by Customer Type
+
+![Cancellation Rate](Q1_Cancellation_Rate_by_Customer_Type.png)
+
+### Monthly Demand by Hotel Type
+
+![Monthly Demand](Q5_Monthly_Demand_by_Hotel_Type.png)
+
+### ADR by Hotel Type
+
+![ADR Analysis](Q4_ADR_by_Hotel_Type.png)
+
+### Correlation Heatmap
+
+![Correlation Heatmap](Q8_Correlation_Heatmap.png)
 
 ## Project Overview
 
