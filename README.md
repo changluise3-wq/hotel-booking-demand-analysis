@@ -4,19 +4,19 @@ This project analyses hotel booking demand data using Python, Pandas, Matplotlib
 
 ### Cancellation Rate by Customer Type
 
-![Cancellation Rate](Q1_Cancellation_Rate_by_Customer_Type.png)
+![Cancellation Rate](assets/Q1_Cancellation_Rate_by_Customer_Type.png)
 
 ### Monthly Demand by Hotel Type
 
-![Monthly Demand](Q5_Monthly_Demand_by_Hotel_Type.png)
+![Monthly Demand](assets/Q5_Monthly_Demand_by_Hotel_Type.png)
 
 ### ADR by Hotel Type
 
-![ADR Analysis](Q4_ADR_by_Hotel_Type.png)
+![ADR Analysis](assets/Q4_ADR_by_Hotel_Type.png)
 
 ### Correlation Heatmap
 
-![Correlation Heatmap](Q8_Correlation_Heatmap.png)
+![Correlation Heatmap](assets/Q8_Correlation_Heatmap.png)
 
 ## Key Findings
 
