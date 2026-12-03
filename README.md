@@ -1,6 +1,6 @@
 # Hotel Booking Demand Analysis
-## Key Visualisations
 This project analyses hotel booking demand data using Python, Pandas, Matplotlib, and Seaborn to identify booking trends, cancellation patterns, and customer behaviour. The analysis transforms raw hotel booking data into actionable business insights through data cleaning, exploratory data analysis (EDA), and visualisation.
+## Key Visualisations
 
 ### Cancellation Rate by Customer Type
 
