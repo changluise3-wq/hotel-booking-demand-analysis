@@ -53,4 +53,57 @@ The dataset contains booking information for city hotels and resort hotels, incl
 ### 1. Data Cleaning
 
 - Handled missing values
-- Checked data
+- Checked data quality
+- Prepared data for analysis
+
+### 2. Exploratory Data Analysis (EDA)
+
+- Booking distribution analysis
+- Cancellation analysis
+- Customer segmentation
+- Length of stay analysis
+
+### 3. Data Visualisation
+
+- Booking trends
+- Cancellation patterns
+- Customer behaviour insights
+
+---
+
+## Key Insights
+
+### Booking Trends
+
+- Identified booking volume patterns across different hotel types.
+
+### Cancellation Analysis
+
+- Investigated factors associated with booking cancellations.
+
+### Customer Behaviour
+
+- Examined differences between customer segments and booking characteristics.
+
+---
+
+## Project Structure
+
+```text
+hotel-booking-demand-analysis
+│
+├── hotel_booking.csv
+├── hotel_booking_analysis.ipynb
+├── charts/
+├── report.pdf
+└── README.md
+```
+
+---
+
+## Author
+
+Luise Chang
+
+Master of Information Technology (Data Analytics)
+University of Technology Sydney (UTS)
